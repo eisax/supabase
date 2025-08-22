@@ -539,4 +539,4 @@ function wrapper(tailwindConfig) {
   })
 }
 
-module.exports = wrapper
+module.exports = wrapper;

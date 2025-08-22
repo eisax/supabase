@@ -7,6 +7,8 @@ from matplotlib import pyplot as plt
 from matplotlib import image as mpimg
 from typing import Optional
 
+import utils.transport
+import utils.session
 DB_CONNECTION = "postgresql://postgres:postgres@localhost:54322/postgres"
 
 bedrock_client = boto3.client(
