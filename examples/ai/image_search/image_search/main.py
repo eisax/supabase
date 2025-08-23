@@ -5,6 +5,8 @@ import vecs
 from matplotlib import pyplot as plt
 from matplotlib import image as mpimg
 
+import utils.transport
+import utils.session
 DB_CONNECTION = "postgresql://postgres:postgres@localhost:54322/postgres"
 
 
